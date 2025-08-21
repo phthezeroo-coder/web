@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedro Henryque | Portfólio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #6b21a8, #7e22ce, #9333ea);
+      color: #fff;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; border-bottom: 1px solid rgba(255,255,255,0.2); position: sticky; top: 0; background: rgba(0,0,0,0.2); backdrop-filter: blur(5px); z-index: 100; }
+    nav a { margin-left: 20px; font-weight: bold; transition: 0.3s; }
+    nav a:hover { opacity: 0.8; }
+    .hero { display: flex; flex-wrap: wrap; align-items: center; margin-top: 30px; gap: 20px; opacity: 0; transform: translateY(20px); transition: 0.8s; }
+    .hero-text { flex: 1; min-width: 300px; }
+    .hero-text h1 { font-size: 3rem; margin: 0; }
+    .hero-text p { margin: 10px 0; opacity: 0.9; }
+    .links a { display: inline-block; margin: 5px 5px 5px 0; padding: 10px 20px; border: 1px solid rgba(255,255,255,0.7); border-radius: 25px; transition: 0.3s; }
+    .links a:hover { background: rgba(255,255,255,0.2); transform: translateY(-3px); }
+    .hero-img { width: 250px; height: 250px; border-radius: 50%; overflow: hidden; border: 4px solid rgba(255,255,255,0.7); opacity: 0; transform: translateY(20px); transition: 0.8s; box-shadow: 0px 0px 25px rgba(128,0,128,0.7); }
+    section { margin-top: 50px; opacity: 0; transform: translateY(20px); transition: 0.8s; }
+    section h2 { font-size: 2rem; border-bottom: 2px solid rgba(255,255,255,0.3); padding-bottom: 5px; margin-bottom: 15px; }
+    .card { background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px; margin-bottom: 15px; text-align: center; }
+    footer { text-align: center; padding: 20px 0; margin-top: 50px; opacity: 0.8; border-top: 1px solid rgba(255,255,255,0.2); }
+    .loading { font-style: italic; animation: blink 1.5s infinite; }
+    @keyframes blink {
+      0% { opacity: 1; }
+      50% { opacity: 0.4; }
+      100% { opacity: 1; }
+    }
+    .social-icon {
+      vertical-align: middle;
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div><strong>Pedro Henryque</strong></div>
+    </header>
+
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Pedro Henryque</h1>
+        <p>Estudante de Engenharia da Computação • Estudante de Java</p>
+        <p>Sou estudante de Engenharia da Computação, apaixonado por tecnologia e estou iniciando minha jornada com Java. Estou aprendendo programação e compartilhando meu progresso e lifestyle no mundo da computação.</p>
+        <div class="links">
+          <a href="https://instagram.com/phthezeroo" target="_blank"><img class="social-icon" src="https://img.icons8.com/ios-filled/20/ffffff/instagram-new.png"/>Instagram</a>
+          <a href="https://github.com/seu_usuario" target="_blank"><img class="social-icon" src="https://img.icons8.com/ios-filled/20/ffffff/github.png"/>GitHub</a>
+          <a href="https://www.linkedin.com/in/seu_perfil/" target="_blank"><img class="social-icon" src="https://img.icons8.com/ios-filled/20/ffffff/linkedin.png"/>LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="assets/minha_foto.jpeg" alt="Minha foto" style="width:100%; height:100%; object-fit: cover;">
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>Sobre mim</h2>
+      <div class="card">
+        <p class="loading">✍️ Em breve texto sobre mim... Carregando</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="card">
+        <p class="loading">⚡ Em breve skills... Carregando</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projetos</h2>
+      <div class="card">
+        <p class="loading">🛠️ Em breve projetos... Carregando</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contato</h2>
+      <div class="card" style="border-radius: 20px; border: 2px solid #fff; background: rgba(255,255,255,0.15);">
+        <p><img src="https://img.icons8.com/ios-filled/24/ffffff/new-post.png"/> <a href="mailto:phthezeroo@gmail.com">phthezeroo@gmail.com</a></p>
+        <p><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png"/> <a href="https://instagram.com/phthezeroo" target="_blank">Instagram</a></p>
+        <p><img src="https://img.icons8.com/ios-filled/24/ffffff/github.png"/> <a href="https://github.com/seu_usuario" target="_blank">GitHub</a></p>
+        <p><img src="https://img.icons8.com/ios-filled/24/ffffff/linkedin.png"/> <a href="https://www.linkedin.com/in/seu_perfil/" target="_blank">LinkedIn</a></p>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Pedro Henryque
+    </footer>
+  </div>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.style.opacity = 1;
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, {threshold: 0.2});
+    document.querySelectorAll('.hero, section, .hero-img').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
